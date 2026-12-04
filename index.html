@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花豆精品产区 | 风土甄选与品质溯源</title>
+<meta name="description" content="麻花豆精品产区官方平台，呈现麻花豆的优质种植带、风土特征、甄选标准与产区故事，用可溯源的品质体系让每一颗麻花豆都值得信赖。">
+<meta name="keywords" content="麻花豆精品产区,麻花豆,精品产区,风土甄选,品质溯源">
+<meta property="og:title" content="麻花豆精品产区 | 风土甄选与品质溯源">
+<meta property="og:description" content="走进麻花豆精品产区，了解核心种植带、甄选标准、风味档案与年度产区资讯。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f5a4e;
+  --brand-2:#1b8a72;
+  --brand-soft:#e3f2ec;
+  --accent:#c98a2b;
+  --accent-soft:#f6ead5;
+  --ink:#16302b;
+  --ink-2:#3d554f;
+  --muted:#6b7f79;
+  --line:#d5e2dd;
+  --bg:#f7faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(15,90,78,.10);
+  --shadow-sm:0 2px 10px rgba(15,90,78,.07);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;transition:color .2s;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;color:var(--ink);}
+h1{font-size:clamp(1.8rem,4.2vw,3rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+h3{font-size:clamp(1.1rem,1.7vw,1.3rem);}
+p{margin:0 0 1em;}
+.container{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:100;}
+.skip:focus{left:12px;top:12px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.05rem;color:var(--brand);letter-spacing:.3px;}
+.brand .mark{
+  width:38px;height:38px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .6rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+.nav-links{display:flex;gap:.2rem;align-items:center;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav-links a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand);}
+.nav-links a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f5a4e 0%,#17715f 55%,#1b8a72 100%);
+  color:#fff;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:680px;max-height:680px;
+  background:radial-gradient(circle,rgba(201,138,43,.35),transparent 70%);pointer-events:none;
+}
+.hero .container{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;}
+.hero h1{color:#fff;}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3em .9em;border-radius:999px;margin-bottom:1rem;
+}
+.hero p{color:#e2f2ec;max-width:38em;font-size:clamp(.95rem,1.3vw,1.08rem);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7em 1.5em;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#241a06;}
+.btn-primary:hover,.btn-primary:focus-visible{background:#e0a044;color:#241a06;transform:translateY(-2px);box-shadow:0 8px 22px rgba(201,138,43,.4);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:430px;}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.7rem .8rem;}
+.hero-stats b{display:block;font-size:clamp(1.1rem,2vw,1.5rem);color:#fff;}
+.hero-stats span{font-size:.78rem;color:#cbe7dd;}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.2);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:56em;margin-bottom:2rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--brand-2);
+  font-weight:700;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-2);}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-sm);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8cf;}
+.card h3{margin-top:0;}
+.card p{color:var(--ink-2);margin-bottom:0;font-size:.95rem;}
+.tag{
+  display:inline-block;font-size:.72rem;letter-spacing:.06em;padding:.2em .7em;border-radius:999px;
+  background:var(--accent-soft);color:#7a5115;font-weight:600;margin-bottom:.7rem;
+}
+.tag.green{background:var(--brand-soft);color:var(--brand);}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split .media-fig figcaption{font-size:.8rem;color:var(--muted);margin-top:.5rem;text-align:center;}
+.checks{list-style:none;padding:0;margin:1rem 0 0;}
+.checks li{position:relative;padding-left:1.9rem;margin-bottom:.65rem;color:var(--ink-2);}
+.checks li::before{
+  content:"";position:absolute;left:0;top:.45em;width:1.05rem;height:1.05rem;border-radius:50%;
+  background:var(--brand-soft);border:2px solid var(--brand-2);
+}
+.checks li::after{
+  content:"";position:absolute;left:.34rem;top:.78em;width:.36rem;height:.2rem;
+  border-left:2px solid var(--brand);border-bottom:2px solid var(--brand);transform:rotate(-45deg);
+}
+
+/* toolbar / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4em 1em;font-size:.86rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{position:relative;flex:1 1 240px;max-width:340px;}
+.search-box input{
+  width:100%;padding:.6em 1em;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(27,138,114,.16);}
+.result-note{font-size:.85rem;color:var(--muted);margin:-.6rem 0 1.2rem;}
+.zone-card{overflow:hidden;padding:0;}
+.zone-card figure{margin:0;}
+.zone-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.zone-card .body{padding:1.2rem 1.3rem 1.4rem;}
+.zone-card .meta{font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin-bottom:.5rem;}
+.zone-card .body p{margin-bottom:0;}
+.hidden{display:none !important;}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.5rem;list-style:none;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.6rem 1.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-2.02rem;top:.4em;width:.85rem;height:.85rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{display:block;font-size:.8rem;letter-spacing:.08em;color:var(--accent);font-weight:700;}
+.timeline h3{margin:.15em 0 .3em;font-size:1.05rem;}
+.timeline p{color:var(--ink-2);font-size:.92rem;margin:0;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);font-family:inherit;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .ic{flex:none;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-size:1rem;transition:transform .25s;}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.2rem 1rem;margin:0;color:var(--ink-2);font-size:.93rem;}
+
+/* interaction bar */
+.actions-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.6rem;
+  padding:1rem 1.2rem;background:var(--brand-soft);border-radius:var(--radius);border:1px solid #cbe6dd;
+}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.5em 1.05em;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px);}
+.act-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act-btn.on .ic{color:#ffe6bd;}
+
+/* quote */
+.quote{
+  background:linear-gradient(135deg,#0f5a4e,#1b8a72);color:#fff;border-radius:var(--radius);
+  padding:clamp(1.6rem,4vw,2.6rem);box-shadow:var(--shadow);
+}
+.quote blockquote{margin:0;font-size:clamp(1rem,1.7vw,1.18rem);line-height:1.85;}
+.quote footer{margin-top:1rem;font-size:.86rem;color:#cbe7dd;}
+
+/* footer */
+.site-footer{background:#0e2b26;color:#c7dbd4;padding:clamp(2rem,5vw,3rem) 0 1.4rem;font-size:.9rem;}
+.site-footer a{color:#dff0ea;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#ffd79a;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.footer-grid h4{color:#fff;font-size:.95rem;margin-bottom:.8rem;letter-spacing:.05em;}
+.footer-grid ul{list-style:none;padding:0;margin:0;}
+.footer-grid li{margin-bottom:.5rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9dbab2;}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.65em 1.3em;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr;}
+  .hero-figure{max-width:560px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 5vw 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.65rem .9rem;border-radius:10px;}
+  .site-header{position:sticky;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .split .media-fig{order:-1;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:none;}
+  .section-head{margin-bottom:1.4rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="麻花豆精品产区首页">
+      <span class="mark" aria-hidden="true">麻</span>
+      <span>麻花豆精品产区</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#terroir">风土概况</a></li>
+        <li><a href="#zones">核心产区</a></li>
+        <li><a href="#standard">甄选标准</a></li>
+        <li><a href="#news">产区资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="container">
+      <div>
+        <span class="eyebrow">Terroir · Selection · Traceability</span>
+        <h1>麻花豆精品产区</h1>
+        <p>从海拔、土壤到采收与烘焙，麻花豆精品产区以一套贯穿全年的风土管理体系，把散落在山谷之间的优质地块串联成可追溯、可品鉴、可复述的完整产地名片。我们用数据记录气候，用手感判断成熟，用风味档案讲述每一批麻花豆的来处。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#zones">查看核心产区</a>
+          <a class="btn btn-ghost" href="#standard">了解甄选标准</a>
+        </div>
+        <div class="hero-stats" aria-label="产区关键数据">
+          <div><b>6</b><span>连片核心种植带</span></div>
+          <div><b>1200m</b><span>平均海拔区间</span></div>
+          <div><b>36</b><span>风味档案条目</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=900&q=70" alt="麻花豆精品产区山谷种植带与晨间云雾景观" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 风土概况 -->
+  <section id="terroir">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">风土概况</span>
+        <h2>为什么麻花豆精品产区值得被认真对待</h2>
+        <p>麻花豆的品质差异，往往在种植之前就已经被写进地形与气候里。麻花豆精品产区覆盖连片山谷、缓坡台地与河谷冲积带三种地貌，各自形成不同的成熟节奏与香气走向。产区管理团队以地块为单位建立档案，记录积温、降水、日照与土壤质地，让风土不再只是描述性的形容词，而成为可以被比对、被复盘的依据。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag green">地形</span>
+          <h3>缓坡台地与排水条件</h3>
+          <p>麻花豆精品产区的多数优质地块位于坡度适中的台地，自然排水顺畅，根系呼吸条件良好。台地边缘保留原生植被带，既稳定水土，也为田间生物提供栖息空间，形成相对平衡的微生态。</p>
+        </article>
+        <article class="card">
+          <span class="tag green">气候</span>
+          <h3>昼夜温差带来的香气积累</h3>
+          <p>清晨云雾与午后日照交替出现，昼夜温差使麻花豆在成熟阶段缓慢积累风味物质。产区气象站按小时记录温湿度变化，为采收窗口的判断提供可比对的历史序列。</p>
+        </article>
+        <article class="card">
+          <span class="tag green">土壤</span>
+          <h3>疏松土层与矿物构成</h3>
+          <p>土层深厚、结构疏松的地块更容易形成稳定的风味基调。麻花豆精品产区在每年休养期进行土壤取样，关注有机质与矿物元素的变化趋势，并据此调整绿肥与覆盖作物方案。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:clamp(1.8rem,4vw,3rem);">
+        <div>
+          <h2 style="font-size:clamp(1.3rem,2.2vw,1.7rem);">从一块地到一杯风味的完整链路</h2>
+          <p>麻花豆精品产区的管理并不止于田块。采收之后，鲜豆进入分级、干燥、静置与复检环节，每一步都有可回溯的记录。我们希望消费者看到的不仅是一个产地名称，而是一条完整的、可验证的品质链路。</p>
+          <ul class="checks">
+            <li>地块档案：记录海拔、坡向、土壤质地与历年表现</li>
+            <li>田间管理：覆盖作物、绿肥轮作与病虫害监测</li>
+            <li>采收分级：按成熟度分批采摘，现场完成初筛</li>
+            <li>干燥静置：控温控湿，保留香气层次与结构感</li>
+            <li>复检入库：风味档案更新后统一编入产区批次</li>
+          </ul>
+        </div>
+        <figure class="media-fig" style="margin:0;">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=70" alt="麻花豆精品产区采收后的分级与干燥处理场景" loading="lazy" width="900" height="600">
+          <figcaption>采收后的分级与静置，是麻花豆风味定型的关键阶段。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心产区 -->
+  <section id="zones" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">核心产区</span>
+        <h2>麻花豆精品产区的六大连片种植带</h2>
+        <p>不同地块的麻花豆呈现出清晰的风味分野：有的偏向坚果与焦糖，有的更强调花果香与清亮酸质。以下为麻花豆精品产区当前重点维护的六大连片种植带，可按风味方向筛选查看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按风味方向筛选产区">
+          <button class="chip active" data-filter="all">全部产区</button>
+          <button class="chip" data-filter="nut">坚果焦糖</button>
+          <button class="chip" data-filter="floral">花果清香</button>
+          <button class="chip" data-filter="cocoa">可可厚韵</button>
+        </div>
+        <div class="search-box">
+          <label for="zoneSearch" class="skip">搜索产区</label>
+          <input type="search" id="zoneSearch" placeholder="搜索产区名称或风味关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前展示 6 个产区地块。</p>
+
+      <div class="grid-3" id="zoneGrid">
+        <article class="card zone-card" data-tags="nut" data-keywords="北岭台地 坚果 焦糖 海拔">
+          <figure><img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=700&q=70" alt="麻花豆精品产区北岭台地连片种植带全景" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <div class="meta"><span>北岭台地</span><span>海拔 1180–1320m</span></div>
+            <h3>北岭台地种植带</h3>
+            <p>以坚果与焦糖为主线，结构圆润，回甘持久。台地边缘保留原生林带，昼夜温差显著，是麻花豆精品产区中成熟节奏最稳定的地块之一。</p>
+          </div>
+        </article>
+
+        <article class="card zone-card" data-tags="floral" data-keywords="云溪谷地 花果 清香 云雾">
+          <figure><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="麻花豆精品产区云溪谷地晨雾中的种植环境" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <div class="meta"><span>云溪谷地</span><span>海拔 1020–1160m</span></div>
+            <h3>云溪谷地种植带</h3>
+            <p>常年晨雾滋养，花果香突出，酸质清亮。谷地地块的麻花豆在浅烘阶段表现尤为出色，是麻花豆精品产区里辨识度极高的风味名片。</p>
+          </div>
+        </article>
+
+        <article class="card zone-card" data-tags="cocoa" data-keywords="石岩坡地 可可 厚韵 矿物">
+          <figure><img src="https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?auto=format&fit=crop&w=700&q=70" alt="麻花豆精品产区石岩坡地疏林与坡面景观" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <div class="meta"><span>石岩坡地</span><span>海拔 1260–1400m</span></div>
+            <h3>石岩坡地种植带</h3>
+            <p>土层富含矿物，风味偏向可可与深色浆果，口感厚实。坡地排水迅速，采收窗口短而集中，考验麻花豆精品产区的组织化采收能力。</p>
+          </div>
+        </article>
+
+        <article class="card zone-card" data-tags="nut" data-keywords="南麓缓坡 坚果 蜂蜜 甜感">
+          <figure><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=700&q=70" alt="麻花豆精品产区南麓缓坡地块与规则种植行" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <div class="meta"><span>南麓缓坡</span><span>海拔 980–1100m</span></div>
+            <h3>南麓缓坡种植带</h3>
+            <p>日照充足，甜感突出，带有蜂蜜与烤坚果气息。缓坡地块便于精细化管理，是麻花豆精品产区中田间数据记录最完整的一片区域。</p>
+          </div>
+        </article>
+
+        <article class="card zone-card" data-tags="floral" data-keywords="溪口冲积带 花香 柑橘 河风">
+          <figure><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=700&q=70" alt="麻花豆精品产区溪口冲积带沿河种植环境" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <div class="meta"><span>溪口冲积带</span><span>海拔 860–960m</span></div>
+            <h3>溪口冲积带</h3>
+            <p>河风穿行，柑橘与白花香气轻盈。冲积带上层疏松，根系活力强，麻花豆精品产区在此推行小批次采摘，以保留细腻的香气层次。</p>
+          </div>
+        </article>
+
+        <article class="card zone-card" data-tags="cocoa" data-keywords="西梁高台 可可 黑巧 高海拔">
+          <figure><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="麻花豆精品产区西梁高台地块与午后光线" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <div class="meta"><span>西梁高台</span><span>海拔 1340–1480m</span></div>
+            <h3>西梁高台种植带</h3>
+            <p>高海拔带来更长成熟期，黑巧克力与香料调性明显。西梁高台是麻花豆精品产区中风味密度最高的一带，适合追求厚重口感的品鉴者。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 甄选标准 -->
+  <section id="standard">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">甄选标准</span>
+        <h2>麻花豆精品产区的四道甄选关口</h2>
+        <p>“精品”不是一句营销形容词，而是一组可执行、可复核的判断。麻花豆精品产区将甄选拆解为四道关口，每一道都有明确的观察项与记录方式，减少主观偏差带来的品质波动。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">第一关 · 田块</span>
+          <h3>地块适种性与田间健康度</h3>
+          <p>评估海拔、坡向、土层结构与排水条件，并持续观察植株长势与田间生物多样性。麻花豆精品产区对连续表现不佳的地块执行休养或轮作，不以短期产量牺牲长期品质。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第二关 · 采收</span>
+          <h3>成熟度一致性与分批采摘</h3>
+          <p>按成熟度分批采收，现场完成初筛与记录。麻花豆精品产区强调“成熟度一致”而非“数量整齐”，因为均匀成熟才是风味稳定的前提。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第三关 · 处理</span>
+          <h3>干燥曲线与静置节奏</h3>
+          <p>控温控湿的干燥过程决定香气保留程度。静置阶段则让风味结构趋于稳定，麻花豆精品产区依据批次含水率与感官复检结果决定入库时间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第四关 · 复检</span>
+          <h3>风味档案与批次可追溯</h3>
+          <p>每批麻花豆都建立独立的风味档案，记录香气、酸质、甜感与余韵描述，并关联地块与处理记录，使麻花豆精品产区的品质主张有据可查。</p>
+        </article>
+      </div>
+
+      <div class="actions-bar" aria-label="内容互动">
+        <button class="act-btn" id="likeBtn" aria-pressed="false"><span class="ic" aria-hidden="true">♥</span><span>点赞 <b id="likeCount">128</b></span></button>
+        <button class="act-btn" id="favBtn" aria-pressed="false"><span class="ic" aria-hidden="true">★</span><span id="favText">收藏本篇</span></button>
+        <button class="act-btn" id="copyBtn"><span class="ic" aria-hidden="true">⧉</span><span>复制链接</span></button>
+        <button class="act-btn" id="shareBtn"><span class="ic" aria-hidden="true">↗</span><span>分享给朋友</span></button>
+      </div>
+
+      <div class="quote" style="margin-top:2rem;">
+        <blockquote>“麻花豆精品产区的价值，不在于说出一个好听的名字，而在于当有人追问‘为什么好’时，我们拿得出地块、批次与风味记录。”<br>—— 产区品质管理组</blockquote>
+        <footer>整理于 2026 年 11 月产区年度复盘会</footer>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产区资讯 -->
+  <section id="news" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">产区资讯</span>
+        <h2>麻花豆精品产区近期动态与观察</h2>
+        <p>气候、采收、风味与市场反馈，都会在年度节奏里留下痕迹。以下为麻花豆精品产区近期的公开动态摘要，供关注产地的读者查阅。</p>
+      </div>
+      <div class="grid-2" style="align-items:start;">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-11-18">2026 · 11 · 18</time>
+            <h3>年度风味档案完成更新</h3>
+            <p>麻花豆精品产区完成本年度 36 条风味档案的复核，新增对高海拔地块香气密度的描述维度，并调整了部分批次的静置建议时长。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-06">2026 · 10 · 06</time>
+            <h3>南麓缓坡推行覆盖作物试验</h3>
+            <p>为改善土壤结构，南麓缓坡地块引入覆盖作物试验，同步记录水分保持与田间生物活动变化，结果将在下一轮休养期评估。</p>
+          </li>
+          <li>
+            <time datetime="2026-08-22">2026 · 08 · 22</time>
+            <h3>云溪谷地采收窗口提前</h3>
+            <p>受夏季降水节奏影响，云溪谷地的成熟进度较往年略早，产区按风味监测结果提前安排分批采摘，以保留清亮的花果香。</p>
+          </li>
+          <li>
+            <time datetime="2026-06-14">2026 · 06 · 14</time>
+            <h3>产区气象站网络扩容</h3>
+            <p>麻花豆精品产区在西梁高台与石岩坡地新增气象监测点位，进一步提升微气候数据的空间分辨率。</p>
+          </li>
+        </ol>
+        <div>
+          <div class="card" style="margin-bottom:1.2rem;">
+            <span class="tag green">观察笔记</span>
+            <h3>风味不是偶然：三个细节决定一致性</h3>
+            <p>同一地块不同批次之间也会出现差异。麻花豆精品产区的经验是抓住三个细节：采收时间点的判断、干燥过程中的湿度控制、以及静置期内是否频繁翻动。把这三件事做稳定，风味的下限就有了保障。</p>
+          </div>
+          <div class="card">
+            <span class="tag green">品鉴提示</span>
+            <h3>如何描述一杯麻花豆的风味</h3>
+            <p>可以先从香气入手，再感受入口的质地与甜感，最后留意余韵长短。麻花豆精品产区建议使用“坚果、焦糖、花果、可可、香料”五类描述词作为共同语言，便于跨批次比较与交流。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于麻花豆精品产区的高频问题</h2>
+        <p>我们把读者最常提出的问题整理如下，帮助快速理解产区的运作方式与品质逻辑。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">麻花豆精品产区的“精品”具体指什么？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它指向一套可复核的甄选流程：地块适种性评估、分批采收、控温控湿干燥以及批次风味复检。麻花豆精品产区用流程约束品质波动，而不是只依赖单次感官印象。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不同种植带的风味差异为什么明显？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>海拔、坡向与土壤结构共同影响成熟速度与风味物质积累。麻花豆精品产区内的高海拔地块往往风味密度更高，而谷地地块更强调清亮香气，差异来自风土本身。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">产区资讯多久更新一次？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规动态按月整理，采收季与年度复盘阶段会加密更新。麻花豆精品产区的公开信息以地块与批次为单位发布，方便读者对照查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通消费者如何了解某批麻花豆的来处？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可依据批次编号查询对应的地块、采收时间与风味档案摘要。麻花豆精品产区将追溯信息视为产品的一部分，而不是附加服务。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">产区如何应对气候波动带来的不确定性？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通过加密气象监测、调整采收窗口与优化干燥方案来分散风险。麻花豆精品产区更看重长期地块健康，因此在必要时会主动降低单季产量。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#top" style="color:#fff;margin-bottom:.8rem;">
+          <span class="mark" aria-hidden="true">麻</span>
+          <span>麻花豆精品产区</span>
+        </a>
+        <p style="color:#a9c6bd;max-width:30em;">以地块档案、分批采收与风味复检为基础的产地体系，让麻花豆精品产区的每一次呈现都有迹可循。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#terroir">风土概况</a></li>
+          <li><a href="#zones">核心产区</a></li>
+          <li><a href="#standard">甄选标准</a></li>
+          <li><a href="#news">产区资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>产区联系</h4>
+        <ul>
+          <li>品质咨询：quality@mahuadou-terroir.example</li>
+          <li>批次查询：trace@mahuadou-terroir.example</li>
+          <li>工作时间：周一至周五 09:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 麻花豆精品产区 版权所有</span>
+      <span>内容为产地文化与品质体系介绍，数据以年度复盘档案为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "麻花豆精品产区",
+  "url": "https://www.mahuadou-terroir.example/",
+  "description": "麻花豆精品产区官方平台，介绍核心种植带、风土特征、甄选标准与批次风味档案。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "麻花豆精品产区",
+    "description": "以地块档案与批次复检为基础的麻花豆产地品质体系。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  var sections = navAnchors.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navAnchors.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var zoneGrid = document.getElementById('zoneGrid');
+  var zoneCards = Array.prototype.slice.call(zoneGrid.querySelectorAll('.zone-card'));
+  var zoneSearch = document.getElementById('zoneSearch');
+  var resultNote = document.getElementById('resultNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = zoneSearch.value.trim().toLowerCase();
+    var shown = 0;
+    zoneCards.forEach(function(card){
+      var tagOk = activeFilter === 'all' || card.getAttribute('data-tags') === activeFilter;
+      var kw = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var searchOk = !q || kw.indexOf(q) !== -1;
+      var ok = tagOk && searchOk;
+      card.classList.toggle('hidden', !ok);
+      if(ok) shown++;
+    });
+    resultNote.textContent = shown > 0
+      ? '当前展示 ' + shown + ' 个产区地块。'
+      : '没有匹配的产区，试试其他风味关键词。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  zoneSearch.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) + (liked ? 1 : -1);
+    likeCount.textContent = n;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favText.textContent = faved ? '已收藏' : '收藏本篇';
+    showToast(faved ? '已加入收藏，方便随时回看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    function done(){ showToast('链接已复制到剪贴板'); }
+    function fail(){ showToast('复制失败，请手动复制浏览器地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    }else{
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(e){ fail(); }
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {
+      title: '麻花豆精品产区',
+      text: '了解麻花豆精品产区的风土、种植带与甄选标准。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      Array.prototype.slice.call(document.querySelectorAll('.faq-item.open')).forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
